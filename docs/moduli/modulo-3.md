@@ -34,6 +34,9 @@ E conta anche *come* ci incontriamo: in un esperimento con coppie di amiche il l
 **2. Il primo web: uno spazio aperto dove chiunque poteva pubblicare (9:15–9:35)**
 Internet nasce come **rete fra computer** (ARPANET, 1969) e diventa uno spazio per tutti con il **World Wide Web** (Tim Berners-Lee, CERN, 1989–1991): pagine collegate da **link**, pubblicate liberamente. Nel primo web **chiunque poteva pubblicare**: una pagina personale, un forum, un blog.
 
+!!! tip "Che cos’è l’ipertesto?"
+    L’**ipertesto** è testo con **collegamenti** (link) che ti portano ad altre parti di testo o ad altre pagine: leggi **saltando** da un argomento all’altro, non solo dall’inizio alla fine. Ted Nelson ha coniato il termine negli anni Sessanta. Tim Berners-Lee al CERN ha unito ipertesto e internet (HTML, HTTP, URL) per creare il **World Wide Web** (1989–1991). Puoi visitare [il primo sito web](https://info.cern.ch/hypertext/WWW/TheProject.html); in classe, il facilitatore può anche **aprirlo in diretta** sul proiettore.
+
 L’**anonimato** era un principio di base: si usava un *nickname* e si poteva parlare di idee senza che contassero età, aspetto o provenienza.
 
 <figure markdown>

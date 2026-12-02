@@ -34,6 +34,9 @@ And *how* we meet matters too: in an experiment with pairs of friends, bonding w
 **2. The early web: an open space where anyone could publish (9:15–9:35)**
 The internet starts as a **network of computers** (ARPANET, 1969) and becomes a space for everyone with the **World Wide Web** (Tim Berners-Lee, CERN, 1989–1991): pages joined by **links**, freely published. On the early web **anyone could publish**: a personal page, a forum, a blog.
 
+!!! tip "What is hypertext?"
+    **Hypertext** is text with **links** that jump you to other text or pages: you read by **following connections**, not only from start to finish. Ted Nelson coined the term in the 1960s. Tim Berners-Lee at CERN combined hypertext with the internet (HTML, HTTP, URLs) to create the **World Wide Web** (1989–1991). You can visit [the first website](https://info.cern.ch/hypertext/WWW/TheProject.html); in class, the facilitator can also **open it live** on the projector.
+
 **Anonymity** was a core tenet: people used a *nickname* and could discuss ideas without age, looks, or origin getting in the way.
 
 <figure markdown>
