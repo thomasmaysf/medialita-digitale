@@ -29,6 +29,8 @@ Gli esseri umani sono animali **sociali**: da sempre abbiamo bisogno di racconta
 
 *Cosa dice la ricerca:* lo **Studio di Harvard sullo sviluppo adulto**, iniziato nel 1938 e tra i più lunghi mai fatti sulla felicità, ha seguito centinaia di persone per tutta la vita. La sua conclusione è semplice: a renderci più felici e più sani nel tempo sono soprattutto **le buone relazioni**, più dei soldi o della fama. È un messaggio che la psicologia del benessere ritrova di continuo: **stare bene con gli altri** è uno dei bisogni più forti che abbiamo.
 
+E conta anche *come* ci incontriamo: in un esperimento con coppie di amiche il legame era più forte **di persona**, poi in videochiamata, al telefono e infine in chat ([Sherman e colleghi, 2013](https://doi.org/10.5817/CP2013-2-3)), e un’indagine su oltre 6.000 persone in vari paesi durante la pandemia ha trovato che solo il contatto **faccia a faccia** era legato a un maggiore benessere ([studio](https://pmc.ncbi.nlm.nih.gov/articles/PMC10758341/)): il digitale aiuta a restare in contatto, ma non sostituisce l’incontro.
+
 **2. Il primo web: uno spazio aperto dove chiunque poteva pubblicare (9:15–9:35)**
 Internet nasce come **rete fra computer** (ARPANET, 1969) e diventa uno spazio per tutti con il **World Wide Web** (Tim Berners-Lee, CERN, 1989–1991): pagine collegate da **link**, pubblicate liberamente. Nel primo web **chiunque poteva pubblicare**: una pagina personale, un forum, un blog.
 
