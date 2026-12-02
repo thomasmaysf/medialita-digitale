@@ -27,6 +27,8 @@ Gli esseri umani sono animali **sociali**: da sempre abbiamo bisogno di racconta
 
 *Domanda al cerchio:* «Se domani sparissero tutti i dispositivi, come faresti sapere a un amico lontano che hai una bella notizia?»
 
+*Cosa dice la ricerca:* lo **Studio di Harvard sullo sviluppo adulto**, iniziato nel 1938 e tra i più lunghi mai fatti sulla felicità, ha seguito centinaia di persone per tutta la vita. La sua conclusione è semplice: a renderci più felici e più sani nel tempo sono soprattutto **le buone relazioni**, più dei soldi o della fama. È un messaggio che la psicologia del benessere ritrova di continuo: **stare bene con gli altri** è uno dei bisogni più forti che abbiamo.
+
 **2. Il primo web: uno spazio aperto dove chiunque poteva pubblicare (9:15–9:35)**
 Internet nasce come **rete fra computer** (ARPANET, 1969) e diventa uno spazio per tutti con il **World Wide Web** (Tim Berners-Lee, CERN, 1989–1991): pagine collegate da **link**, pubblicate liberamente. Nel primo web **chiunque poteva pubblicare**: una pagina personale, un forum, un blog.
 

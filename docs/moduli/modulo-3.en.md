@@ -27,6 +27,8 @@ Humans are **social** animals: we have always needed to tell, ask, warn, and fee
 
 *Circle question:* "If every device vanished tomorrow, how would you tell a faraway friend you have good news?"
 
+*What the research says:* the **Harvard Study of Adult Development**, started in 1938 and one of the longest studies of happiness ever done, has followed hundreds of people across their whole lives. Its conclusion is simple: what keeps us happier and healthier over time is above all **good relationships**, more than money or fame. Well-being research keeps finding the same thing: **connecting with others** is one of the strongest needs we have.
+
 **2. The early web: an open space where anyone could publish (9:15–9:35)**
 The internet starts as a **network of computers** (ARPANET, 1969) and becomes a space for everyone with the **World Wide Web** (Tim Berners-Lee, CERN, 1989–1991): pages joined by **links**, freely published. On the early web **anyone could publish**: a personal page, a forum, a blog.
 
