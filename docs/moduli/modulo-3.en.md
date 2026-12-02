@@ -27,8 +27,15 @@ Humans are **social** animals: we have always needed to tell, ask, warn, and fee
 
 *Circle question:* "If every device vanished tomorrow, how would you tell a faraway friend you have good news?"
 
+*What the research says:* the **Harvard Study of Adult Development**, started in 1938 and one of the longest studies of happiness ever done, has followed hundreds of people across their whole lives. Its conclusion is simple: what keeps us happier and healthier over time is above all **good relationships**, more than money or fame. Well-being research keeps finding the same thing: **connecting with others** is one of the strongest needs we have.
+
+And *how* we meet matters too: in an experiment with pairs of friends, bonding was strongest **in person**, then on video chat, audio and finally text chat ([Sherman et al., 2013](https://doi.org/10.5817/CP2013-2-3)), and a survey of more than 6,000 people across several countries during the pandemic found that only **face-to-face** contact was linked to greater well-being ([study](https://pmc.ncbi.nlm.nih.gov/articles/PMC10758341/)): digital tools help us stay in touch, but they don't replace meeting up.
+
 **2. The early web: an open space where anyone could publish (9:15–9:35)**
 The internet starts as a **network of computers** (ARPANET, 1969) and becomes a space for everyone with the **World Wide Web** (Tim Berners-Lee, CERN, 1989–1991): pages joined by **links**, freely published. On the early web **anyone could publish**: a personal page, a forum, a blog.
+
+!!! tip "What is hypertext?"
+    **Hypertext** is text with **links** that jump you to other text or pages: you read by **following connections**, not only from start to finish. Ted Nelson coined the term in the 1960s. Tim Berners-Lee at CERN combined hypertext with the internet (HTML, HTTP, URLs) to create the **World Wide Web** (1989–1991). You can visit [the first website](https://info.cern.ch/hypertext/WWW/TheProject.html); in class, the facilitator can also **open it live** on the projector.
 
 **Anonymity** was a core tenet: people used a *nickname* and could discuss ideas without age, looks, or origin getting in the way.
 
