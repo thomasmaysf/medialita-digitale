@@ -76,6 +76,54 @@ Cerchio e contributi: cosa significa **dipendenza** nel senso di abitudini diffi
 
 ### Parte C — Laboratorio: dallo strumento allo streaming (12:00–13:20)
 
-Confronto pratico tra **strumenti** e **servizi** di ascolto: cosa cambia dal suono **fisico** (strumento acustico) a **file** e **streaming**; diritti d’autore e costi invisibili in una forma adatta ai ragazzi.
+Percorso pratico dal suono **analogico** (supporto fisico) al **digitale** (numeri in un file) fino allo **streaming** (ascolto senza possedere il brano): stesso tema musicale su supporti diversi, per sentire cosa cambia nell’**ascolto**, nella **qualità** e nel **controllo**.
 
-<!-- TODO: piano di lezione dettagliato (schede, materiali, tempi interni, musica di esempio senza violare copyright) -->
+**Preparazione mattutina (prima della Parte A, ~5 min)**
+
+**0. Registriamo «Fra’ Martino»** — Si registra **una sola voce** (un/a volontario/a, o il gruppo all’unisono) che canta *Fra’ Martino* su **nastro audiocassetta**. Questa registrazione si **riusa** in Parte C. *Fra’ Martino* è un **canone** tradizionale di **dominio pubblico**: ogni voce entra a turno sulla stessa melodia (vedi nota sotto).
+
+**1. Vinile — analogico (12:00–12:10)**
+
+- **Intro:** sul disco la **scanalatura** trasporta fisicamente l’onda sonora; il giradischi la legge con l’ago.
+- **Ascolto:** un brano da **vinile** (meglio se lo stesso pezzo, o un pezzo comparabile, che userete anche su altri supporti).
+- **Commento:** cosa si sente? C’è «calore», rumore di fondo, limiti del supporto?
+
+*Domanda al cerchio:* «Il suono che sentite viene *da dentro* il disco o *è scritto* come numeri?»
+
+**2. Audiocassetta — analogico (12:10–12:25)**
+
+- **Intro:** sul nastro il suono è **magnetico** — particelle orientate sulla striscia.
+- **Ascolto:** un brano registrato su **cassetta** + **commento**.
+- **Canone REC + VOCE:** riascoltate la **registrazione del mattino** (*Fra’ Martino*) e cantate il **canone dal vivo** sopra il nastro (una voce registrata, le altre entrano a turno, come in coro).
+
+**3. Digitale (12:25–13:15, inclusa sperimentazione e riascolto)**
+
+- **CD:** lo stesso brano (o equivalente) da **lettore CD** — il laser legge **numeri** incisi sul disco.
+- **File e streaming:** sul **computer** confrontate **mp3** (compresso, file più piccolo), **FLAC** (senza perdita di qualità, file più grande) e un brano da **servizio di streaming** (non «possedete» il file: lo ascoltate da una libreria online).
+- **Intro breve:** il suono diventa **numeri**; mp3 «butta via» parte dell’informazione per stare in meno spazio; FLAC la conserva; con lo streaming pagate (o accettate pubblicità) per **accedere**, non per **tenere** la musica.
+- **Canone REC + REC:** importate o registrate di nuovo la base di *Fra’ Martino* nel programma multitraccia; **sovrainciseite** voci una alla volta sul computer, costruendo il canone **traccia per traccia** (come avete fatto dal vivo sulla cassetta).
+- **Ad lib:** spazio per **improvvisazione** o strati extra (battiti, rumori, seconda melodia) — sempre con consenso del gruppo e volume controllato.
+
+**Chiusura (13:15–13:20)**
+
+Si torna al tema brochure: dal **corpo/strumento** al **file** allo **streaming**, cosa **guadagniamo** (portabilità, accesso immediato, riproduzione perfetta) e cosa **perdiamo** (proprietà del brano, qualità se solo mp3, attenzione al **diritto d’autore** e ai **costi invisibili** dello streaming — abbonamenti, dati, energia, lavoro degli artisti).
+
+*Domanda al cerchio:* «Se poteste tenere solo *un* modo di ascoltare musica per un anno, quale scegliereste e perché?»
+
+#### Materiale (lab Parte C)
+
+| Elemento | Uso |
+|----------|-----|
+| Giradischi + dischi in buono stato | Punto 1 |
+| Mangianastri con **registrazione** + **cassetta vergine** + microfono | Mattina (punto 0) e punto 2 |
+| Lettore **CD** + almeno un CD del brano scelto | Punto 3 |
+| **Computer** con software di registrazione **multitraccia** gratuito (es. [Audacity](https://www.audacityteam.org/)) | Canone REC + REC e confronto file |
+| Casse / amplificazione adeguata alla stanza | Tutto il lab |
+| **Stesso brano** (o equivalente) in **mp3** e **FLAC** sul computer | Confronto qualità |
+| Account o demo di un **servizio di streaming** (solo ascolto in classe, senza condividere password personali) | Contrasto «non possiedi il file» |
+
+#### Nota — *Fra’ Martino* (canone)
+
+Melodia tradizionale europea (*Frère Jacques*), **dominio pubblico**: adatta a scuola senza diritti d’autore da pagare. Nel canone le voci **entrano a distanza di pochi battiti** sulla stessa linea melodica; basta che il gruppo conosca l’inizio della fila («Fra’ Martino campanaro…» o sillabazione scelta dal facilitatore).
+
+*Per chi replica:* i tempi sono indicativi — si possono accorciare vinile/cassetta se il gruppo è piccolo e dare più minuti al multitraccia. Senza giradischi si può partire dalla cassetta e spiegare il vinile con video o immagini. Sostituite *Fra’ Martino* con un altro canone o round **in pubblico dominio** se la scuola preferisce. Verificate il volume e l’igiene acustica; un adulto gestisce cavi, aghi e registrazione. Documentate quali brani commerciali usate solo in ascolto breve in classe (fair use / licenza scuola) oppure usate versioni libere dello stesso pezzo su CD/mp3 che possedete legalmente.
