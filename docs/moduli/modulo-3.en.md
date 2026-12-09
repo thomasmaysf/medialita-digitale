@@ -76,6 +76,54 @@ Circle and input: what **dependence** means as habits that are hard to stop; **e
 
 ### Part C — Lab: from instrument to streaming (12:00–13:20)
 
-Practical comparison between **acoustic instruments** and **files / streaming**; invisible costs and **copyright** in age-appropriate language.
+A hands-on path from **analog** sound (on a physical carrier) to **digital** (numbers in a file) to **streaming** (listening without owning the track): the same musical idea on different media so the group can hear what changes in **listening**, **quality**, and **control**.
 
-<!-- TODO: detailed lesson plan (worksheets, timing, example tracks without copyright issues) -->
+**Morning setup (before Part A, ~5 min)**
+
+**0. Record “Frère Jacques / Fra’ Martino”** — Record **one voice** (a volunteer, or the group in unison) singing *Frère Jacques / Fra’ Martino* onto an **audio cassette**. You **reuse** this recording in Part C. The tune is a traditional **public-domain** **round**: each voice enters in turn on the same melody (see note below).
+
+**1. Vinyl — analog (12:00–12:10)**
+
+- **Intro:** on a record the **groove** physically carries the sound wave; the turntable reads it with the stylus.
+- **Listen:** a track from **vinyl** (ideally the same piece, or a comparable one, that you will use on other formats too).
+- **Comment:** what do you hear? Warmth, surface noise, limits of the medium?
+
+*Circle question:* “Does the sound you hear come *from inside* the disc, or is it *written* as numbers?”
+
+**2. Audio cassette — analog (12:10–12:25)**
+
+- **Intro:** on tape the sound is **magnetic** — particles aligned on the strip.
+- **Listen:** a track on **cassette** + **comment**.
+- **Round REC + VOICE:** play back the **morning recording** (*Frère Jacques / Fra’ Martino*) and sing the **round live** over the tape (one voice recorded, others enter in turn, like in choir).
+
+**3. Digital (12:25–13:15, including experiments and playback)**
+
+- **CD:** the same track (or equivalent) on a **CD player** — the laser reads **numbers** etched on the disc.
+- **Files and streaming:** on a **computer**, compare **mp3** (compressed, smaller file), **FLAC** (lossless, larger file), and a track from a **streaming service** (you do not “own” the file: you listen from an online library).
+- **Short intro:** sound becomes **numbers**; mp3 drops some data to save space; FLAC keeps it; with streaming you pay (or accept ads) for **access**, not to **keep** the music.
+- **Round REC + REC:** import or re-record the *Frère Jacques / Fra’ Martino* backing in multitrack software; **overdub** voices one at a time on the computer, building the round **track by track** (as you did live over the cassette).
+- **Ad lib:** room for **improvisation** or extra layers (beats, sounds, second melody) — with group agreement and controlled volume.
+
+**Wrap-up (13:15–13:20)**
+
+Tie back to the brochure theme: from **body/instrument** to **file** to **streaming**, what we **gain** (portability, instant access, repeatable playback) and what we **lose** (owning the track, quality if only mp3, attention to **copyright** and the **hidden costs** of streaming — subscriptions, data, energy, artists’ work).
+
+*Circle question:* “If you could keep only *one* way to listen to music for a year, which would you choose and why?”
+
+#### Materials (Part C lab)
+
+| Item | Use |
+|------|-----|
+| Turntable + records in good condition | Step 1 |
+| **Recording** cassette deck + **blank** cassette + microphone | Morning (step 0) and step 2 |
+| **CD** player + at least one CD of the chosen track | Step 3 |
+| **Computer** with free **multitrack** recording software (e.g. [Audacity](https://www.audacityteam.org/)) | Round REC + REC and file comparison |
+| Speakers / amplification suited to the room | Whole lab |
+| **Same track** (or equivalent) as **mp3** and **FLAC** on the computer | Quality comparison |
+| Account or demo of a **streaming service** (class listening only; do not share personal passwords) | Contrast “you don’t own the file” |
+
+#### Note — *Frère Jacques / Fra’ Martino* (round)
+
+Traditional European melody, **public domain**: fine for school without licensing fees. In a round, voices **enter a few beats apart** on the same line; the group only needs to know how the first voice starts (“Frère Jacques, dormez-vous?” / “Fra’ Martino campanaro…”, or syllables chosen by the facilitator).
+
+*For those replicating:* timings are indicative — shorten vinyl/cassette if the group is small and give more time to multitrack. Without a turntable, start from cassette and explain vinyl with video or pictures. Swap *Frère Jacques / Fra’ Martino* for another **public-domain** round if your school prefers. Check volume and hearing safety; an adult handles cables, styli, and recording. Document any commercial tracks you play briefly in class (fair use / school licence) or use lawfully owned versions on CD/mp3.
